@@ -1,0 +1,42 @@
+# Cyber Learning — CEI Content Backlog
+
+Source: 27 AI-researched handoffs captured 2026-12-13.
+
+Each row is a candidate CEI Labs module, resource list, or briefing. Original handoff files are kept in the private archive.
+
+| Handoff | Potential CEI use | Premise |
+|---|---|---|
+| 17 Free Cybersecurity Resources Handoff | Learning path / resource list | # 17 Free Cybersecurity Resources Handoff HANDOFF · EVA BENN [email] · 27 NOV 2026 · LIST BY ANDREW BELLINI [email] 17 free cybersecurity resources, in the order the reel says to do them Eva Benn's 65 |
+| AI Tools for Cybersecurity Handoff | Toolkit module / reference | # AI Tools for Cybersecurity Handoff HANDOFF · FROM KEREM'S REEL instagram.com/reel/Da5C2naME5b ↗ Checked 22 Nov 2026 7 AI tools for cybersecurity, sorted by the job they do. The reel mixes three different kinds of tool, |
+| ARTEX Handoff — The AI Pentest Framework, Explained & Integrated Safely | Reference content | # ARTEX Handoff — The AI Pentest Framework, Explained & Integrated Safely HANDOFF · SECURITY RESEARCH · NOV 2026 ARTEX: the AI pentest crew attackers borrowed — and how to run it against yourself first Arjay McCandless's |
+| Cybersecurity Podcasts Handoff | Learning path / resource list | # Cybersecurity Podcasts Handoff FROM SCOTT ALTIPARMAK'S REEL · OCT 15, 2026 Five cybersecurity podcasts, in the order Scott plays them Scott Altiparmak — security engineer, 308K followers, self-described "professional c |
+| Cybersecurity Projects Handoff | Reference content | # Cybersecurity Projects Handoff SOURCE — Reel by JK [email] · posted Nov 23, 2026 · instagram.com/reel/DgFK10HyUGc 70 cybersecurity projects, beginner to advanced — one GitHub repo JK's reel scrolls a single reposi |
+| DoD and NSA Cybersecurity Programs Handoff | Learning path / resource list | # DoD and NSA Cybersecurity Programs Handoff ★ ★ ★ ★ ★ Five ways the DoD & NSA will pay you to break into cybersecurity Sandra's reel lists the top 5 DoD and NSA apprenticeship & scholarship programs for U.S. citizens. T |
+| Find Exploits Beyond Exploit-DB — Handoff | Toolkit module / reference | # Find Exploits Beyond Exploit-DB — Handoff HANDOFF · INSTAGRAM REEL CREATOR ZAGREO — @sono.zagreo POSTED NOV 24, 2026 “DOVE TROVARE GLI EXPLOIT (OLTRE A EXPLOIT-DB)” Find exploits beyond Exploit-DB Exploit-DB is where e |
+| First Flag CTF Handoff — 7 Free Sites, In Order | Wargame room / hands-on lab | # First Flag CTF Handoff — 7 Free Sites, In Order HANDOFF · KEREM [email] · REEL DGAQ5SYIZZG Your first flag does not cost anything. Kerem's reel lists 7 free Capture The Flag sites in the order to play them — from |
+| Free Cyber Attack Practice Handoff | Wargame room / hands-on lab | # Free Cyber Attack Practice Handoff Reel by Johann Lahoud · @cyberwithjohann Posted Dec 4, 2026 “5 free ways to practise handling a real cyber attack” All five sources checked live Dec 5, 2026 Five free ways to practise |
+| Free Cybersecurity Learning Resources — Handoff | Learning path / resource list | # Free Cybersecurity Learning Resources — Handoff HANDOFF · INSTAGRAM REEL BY VOLKAN ERDOGAN [email] · OCT 31, 2026 Free Cybersecurity Learning Resources Volkan's pitch is that most developers skip security because  |
+| GitHub Cybersecurity Repos Handoff — 5 Free Repos to Learn Security | Toolkit module / reference | # GitHub Cybersecurity Repos Handoff — 5 Free Repos to Learn Security HANDOFF · GITHUB / CYBERSECURITY Source reel: Nov 16, 2026 Five GitHub repos that teach cybersecurity for free Johann Lahoud's reel skips the paid-cou |
+| GitHub Cybersecurity Study Plans Handoff | Learning path / resource list | # GitHub Cybersecurity Study Plans Handoff Three GitHub study plans that cover the whole road Efe Ertekin's carousel skips the usual course ads and points at three free GitHub repositories instead: one gives you a day-by |
+| Heretic Handoff | Reference content | # Heretic Handoff HANDOFF · ARIACODEZ REEL · DEC 8, 2026 · VERIFIED DEC 8, 2026 Heretic, archived. A free, open-source tool that edits open-weight language models on your own hardware — no training run required. By defau |
+| HexStrike AI Handoff | Reference content | # HexStrike AI Handoff REEL HANDOFF · NADEEM KHAN [email] · DEC 6, 2026 · VERIFIED DEC 8, 2026 HexStrike AI: an AI client with hands on 150+ security tools HexStrike AI v6.0 is a Python MCP server that lets an AI cl |
+| Malmons Lab Malware Analysis Handoff | Reference content | # Malmons Lab Malware Analysis Handoff HANDOFF · MALWARE ANALYSIS TRAINING Real malware. Zero risk. In your browser. Pato \| Sistemas' [email] Nov 26 reel points at Malmons Lab — a gamified malware-analysis p |
+| Morning Cyber News Handoff | Blue-team exercise / briefing | # Morning Cyber News Handoff MORNING CYBER NEWS — HANDOFF SITES CHECKED THU, NOV 26, 2026 SOURCE: JOHANN LAHOUD [email] Five sites cybersecurity pros read every morning Johann Lahoud's reel from today lists th |
+| NSA Cyber Tools Handoff | Toolkit module / reference | # NSA Cyber Tools Handoff HANDOFF · NSA OPEN-SOURCE TOOLS Seven NSA tools. One is your next install. An 8-slide carousel of cheat sheets for tools the NSA built and released publicly — reverse engineering, ICS mapping, d |
+| Pentest Repos — SecLists, PayloadsAllTheThings & HackTricks Handoff | Toolkit module / reference | # Pentest Repos — SecLists, PayloadsAllTheThings & HackTricks Handoff Handoff · Source: Efe Ertekin [email] Instagram carousel, Nov 28, 2026 — “GitHub repos that give you an unfair advantage.” The caption gate |
+| Pro Pentester Tools 2026 Handoff | Toolkit module / reference | # Pro Pentester Tools 2026 Handoff SOURCE — Kyle [email] founder of CyberKy · Reel “How pros actually hack in 2026” · Nov 27, 2026 · All tools verified live Nov 28, 2026 The pro pentester toolchain, recon to Active |
+| pwn.college Handoff | Reference content | # pwn.college Handoff Source reel: saibtech [email] · posted Nov 21, 2026 · 525 likes #cybersecurity #ethicalhacking #freeresources Hook: “SECRET WEBSITE YOU SHOULD KNOW!” pwn.college — ASU’s free hacking dojo, whit |
+| Python for Cybersecurity — Handoff for All 8 Sites | Reference content | # Python for Cybersecurity — Handoff for All 8 Sites HANDOFF · FROM KEREM'S REEL · 8 SITES, ONE PATH Learn Python for cybersecurity — without guessing where to start The reel lists eight places to learn Python for securi |
+| Real Attack Data Labs Handoff | Wargame room / hands-on lab | # Real Attack Data Labs Handoff SOURCE — Instagram reel by Andy Jones [email] co-authored with Empirical Training · posted Nov 26, 2026 · 50 sec Labs built from real attack data — not textbook scenarios The  |
+| SOC Blue Team Projects Handoff — 7 GitHub Projects That Get You Hired | Blue-team exercise / briefing | # SOC Blue Team Projects Handoff — 7 GitHub Projects That Get You Hired Handoff · SOC / Blue Team portfolio Source: Instagram reel by @cybernarad 7 projects · 1 home lab · 1 portfolio BLUE TEAM · DETECTION · DFIR 7 GitHu |
+| SOC Practice Websites Handoff | Wargame room / hands-on lab | # SOC Practice Websites Handoff Source reel: Johann Lahoud [email] Posted Oct 31, 2026 “5 Free Websites to Practise SOC Analyst Skills” Five free websites to practise SOC analyst skills Johann's reel gates the |
+| Threat Intel Websites Handoff | Blue-team exercise / briefing | # Threat Intel Websites Handoff HANDOFF · FROM JOHANN LAHOUD [email] · INSTAGRAM REEL, NOV 26, 2026 · ALL FIVE SITES VERIFIED LIVE NOV 26, 2026 5 free websites analysts use to track hackers Threat intelligence |
+| Vibe Code Security Repos Handoff | Toolkit module / reference | # Vibe Code Security Repos Handoff HANDOFF · VIBE-CODE SECURITY · VERIFIED DEC 3, 2026 Three repos to check before you ship anything you vibe coded AI can write your code fast. That doesn't mean it's safe. This handoff c |
+| Well-Kept Secrets Handoff | Reference content | # Well-Kept Secrets Handoff GLACIER AI TECH [email] · REEL DEC 8, 2026 · VERIFIED DEC 8, 2026 Well-Kept Secrets An interactive visual course that makes invisible security mechanisms visible: follow a message fro |
+
+## Suggested first modules
+
+- **Beginner path** — First Flag CTF, Free Cyber Attack Practice, pwn.college
+- **Blue team** — SOC Practice Websites, SOC Blue Team Projects, Threat Intel Websites
+- **Tooling** — Pentest Repos, Pro Pentester Tools, NSA Cyber Tools
+- **Learning paths** — GitHub Cybersecurity Study Plans, Free Cybersecurity Learning Resources
