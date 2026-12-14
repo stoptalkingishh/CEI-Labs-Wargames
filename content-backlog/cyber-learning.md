@@ -1,16 +1,18 @@
 # Cyber Learning — CEI Content Backlog
 
-Source: 27 AI-researched handoffs captured 2026-12-13.
+Source: 30 AI-researched handoffs captured 2026-12-14.
 
 Each row is a candidate CEI Labs module, resource list, or briefing. Original handoff files are kept in the private archive.
 
 | Handoff | Potential CEI use | Premise |
 |---|---|---|
 | 17 Free Cybersecurity Resources Handoff | Learning path / resource list | 17 free cybersecurity resources, in the order the reel says to do them Eva Benn's 65-second Black Friday reel — “before you spend another dollar on cybersecurity courses” — walks through 17 free resources built mostly by Andrew Bellini (TCM Security / GoHack A |
+| INDEX.md | Reference content | - [17 Free Cybersecurity Resources Handoff](17-free-cybersecurity-resources-handoff.md) - [AI Tools for Cybersecurity Handoff](ai-tools-for-cybersecurity-handoff.md) - [ARTEX Handoff — The AI Pentest Framework, Explained & Integrated Safely](artex-handoff.md)  |
 | AI Tools for Cybersecurity Handoff | Toolkit module / reference | instagram.com/reel/Da5C2naME5b ↗ Checked 22 Nov 2026 7 AI tools for cybersecurity, sorted by the job they do. The reel mixes three different kinds of tool, and that's the part that matters. Three attack networks and systems (PentestGPT, CAI, HexStrike AI), one |
 | ARTEX Handoff — The AI Pentest Framework, Explained & Integrated Safely | Reference content | ARTEX: the AI pentest crew attackers borrowed — and how to run it against yourself first Arjay McCandless's reel [email] Nov 18, 2026) puts it bluntly: an open-source framework called ARTEX is “destroying the internet.” The FBI agrees it's dangerous — its Nov  |
 | Cybersecurity Podcasts Handoff | Learning path / resource list | Five cybersecurity podcasts, in the order Scott plays them Scott Altiparmak — security engineer, 308K followers, self-described "professional cybersecurity yapper" — credits these five shows with getting him into the field and keeping him sharp. Below: what ea |
 | Cybersecurity Projects Handoff | Reference content | 70 cybersecurity projects, beginner to advanced — one GitHub repo JK's reel scrolls a single repository: CarterPerez-dev/Cybersecurity-Projects. It's a catalog of 70 hands-on projects — 43 with full source code today, the rest written-up synopses — with teachi |
+| Cybersecurity Shows Watch Handoff | Learning path / resource list | SCOTT ALTIPARMAK · @SCOTTALTIPARMAK · DEC 13, 2026 Five shows. One is actually about hacking. Scott's cybersecurity watch list is a good list — but it's five different genres wearing one hashtag. One real hacking drama, one startup comedy, one kids' cartoon pl |
 | DoD and NSA Cybersecurity Programs Handoff | Learning path / resource list | ★ ★ ★ ★ ★ Five ways the DoD & NSA will pay you to break into cybersecurity Sandra's reel lists the top 5 DoD and NSA apprenticeship & scholarship programs for U.S. citizens. This handoff verifies every one against the official postings — what each actually pay |
 | Find Exploits Beyond Exploit-DB — Handoff | Toolkit module / reference | CREATOR ZAGREO — @sono.zagreo POSTED NOV 24, 2026 “DOVE TROVARE GLI EXPLOIT (OLTRE A EXPLOIT-DB)” Find exploits beyond Exploit-DB Exploit-DB is where everyone looks first — which is exactly why it's incomplete. New proof-of-concepts land on GitHub, Packet Stor |
 | First Flag CTF Handoff — 7 Free Sites, In Order | Wargame room / hands-on lab | Your first flag does not cost anything. Kerem's reel lists 7 free Capture The Flag sites in the order to play them — from your very first flag to your first live competition. This handoff keeps his order, verifies every site, and turns it into a plan you can s |
@@ -18,6 +20,7 @@ Each row is a candidate CEI Labs module, resource list, or briefing. Original ha
 | Free Cybersecurity Learning Resources — Handoff | Learning path / resource list | Free Cybersecurity Learning Resources Volkan's pitch is that most developers skip security because it feels huge and they don't know where to start. His fix is three free resources, in this order: a day-by-day plan so you always know what's next, a big-picture |
 | GitHub Cybersecurity Repos Handoff — 5 Free Repos to Learn Security | Toolkit module / reference | Five GitHub repos that teach cybersecurity for free Johann Lahoud's reel skips the paid-course pitch entirely: five public GitHub repositories, zero cost — free to read and clone with no account at all. Four of them are curated indexes — maps to thousands of o |
 | GitHub Cybersecurity Study Plans Handoff | Learning path / resource list | Three GitHub study plans that cover the whole road Efe Ertekin's carousel skips the usual course ads and points at three free GitHub repositories instead: one gives you a day-by-day schedule for 90 days, one maps the full beginner-to-expert road, and one split |
+| GOAD Active Directory Lab Handoff | Wargame room / hands-on lab | SCOTT ALTIPARMAK [email] · DEC 13, 2026 · VERIFIED DEC 13, 2026 GOAD: a deliberately vulnerable Active Directory kingdom Game of Active Directory (GOAD) by Orange Cyberdefense builds a ready-made, misconfigured Windows domain — Game of Thrones–themed forests,  |
 | Heretic Handoff | Reference content | Heretic, archived. A free, open-source tool that edits open-weight language models on your own hardware — no training run required. By default it suppresses refusals; with other configs it can reduce slop, sycophancy, humor, or verbosity. The original repo is  |
 | HexStrike AI Handoff | Reference content | HexStrike AI: an AI client with hands on 150+ security tools HexStrike AI v6.0 is a Python MCP server that lets an AI client you already use — Claude Desktop, Cursor, VS Code Copilot, Roo Code — call real pentesting tools (nmap, nuclei, sqlmap, gobuster…) inst |
 | Malmons Lab Malware Analysis Handoff | Reference content | Real malware. Zero risk. In your browser. Pato \| Sistemas' [email] Nov 26 reel points at Malmons Lab — a gamified malware-analysis platform by Lena Yu (LambdaMamba) where you dissect real specimens like ILOVEYOU, WannaCry and Stuxnet inside a simulated Windows |
@@ -39,4 +42,5 @@ Each row is a candidate CEI Labs module, resource list, or briefing. Original ha
 - **Beginner path** — First Flag CTF, Free Cyber Attack Practice, pwn.college
 - **Blue team** — SOC Practice Websites, SOC Blue Team Projects, Threat Intel Websites
 - **Tooling** — Pentest Repos, Pro Pentester Tools, NSA Cyber Tools
+- **Active Directory** — GOAD lab
 - **Learning paths** — GitHub Cybersecurity Study Plans, Free Cybersecurity Learning Resources
