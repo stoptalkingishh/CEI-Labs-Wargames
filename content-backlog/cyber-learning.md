@@ -1,13 +1,12 @@
 # Cyber Learning — CEI Content Backlog
 
-Source: 30 AI-researched handoffs captured 2026-12-14.
+Source: 29 AI-researched handoffs captured 2026-12-14.
 
 Each row is a candidate CEI Labs module, resource list, or briefing. Original handoff files are kept in the private archive.
 
 | Handoff | Potential CEI use | Premise |
 |---|---|---|
 | 17 Free Cybersecurity Resources Handoff | Learning path / resource list | 17 free cybersecurity resources, in the order the reel says to do them Eva Benn's 65-second Black Friday reel — “before you spend another dollar on cybersecurity courses” — walks through 17 free resources built mostly by Andrew Bellini (TCM Security / GoHack A |
-| INDEX.md | Reference content | - [17 Free Cybersecurity Resources Handoff](17-free-cybersecurity-resources-handoff.md) - [AI Tools for Cybersecurity Handoff](ai-tools-for-cybersecurity-handoff.md) - [ARTEX Handoff — The AI Pentest Framework, Explained & Integrated Safely](artex-handoff.md)  |
 | AI Tools for Cybersecurity Handoff | Toolkit module / reference | instagram.com/reel/Da5C2naME5b ↗ Checked 22 Nov 2026 7 AI tools for cybersecurity, sorted by the job they do. The reel mixes three different kinds of tool, and that's the part that matters. Three attack networks and systems (PentestGPT, CAI, HexStrike AI), one |
 | ARTEX Handoff — The AI Pentest Framework, Explained & Integrated Safely | Reference content | ARTEX: the AI pentest crew attackers borrowed — and how to run it against yourself first Arjay McCandless's reel [email] Nov 18, 2026) puts it bluntly: an open-source framework called ARTEX is “destroying the internet.” The FBI agrees it's dangerous — its Nov  |
 | Cybersecurity Podcasts Handoff | Learning path / resource list | Five cybersecurity podcasts, in the order Scott plays them Scott Altiparmak — security engineer, 308K followers, self-described "professional cybersecurity yapper" — credits these five shows with getting him into the field and keeping him sharp. Below: what ea |
