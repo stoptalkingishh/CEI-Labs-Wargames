@@ -1,14 +1,16 @@
 # Cyber Learning — CEI Content Backlog
 
-Source: 29 AI-researched handoffs captured 2026-12-14.
+Source: 31 AI-researched handoffs captured 2026-12-20.
 
 Each row is a candidate CEI Labs module, resource list, or briefing. Original handoff files are kept in the private archive.
 
 | Handoff | Potential CEI use | Premise |
 |---|---|---|
 | 17 Free Cybersecurity Resources Handoff | Learning path / resource list | 17 free cybersecurity resources, in the order the reel says to do them Eva Benn's 65-second Black Friday reel — “before you spend another dollar on cybersecurity courses” — walks through 17 free resources built mostly by Andrew Bellini (TCM Security / GoHack A |
+| 30 Claude Hacking Tools — Verified Handoff | Learning path / resource list | Semicolon Security [email] with Maitham Dhaine · carousel, Dec 17, 2026 · verified Dec 20, 2026 · original post 30 “hacking tools to install in Claude” — verified, no DM needed The carousel is real and the list is mostly solid — but “install in Claude” is doin |
 | AI Tools for Cybersecurity Handoff | Toolkit module / reference | instagram.com/reel/Da5C2naME5b ↗ Checked 22 Nov 2026 7 AI tools for cybersecurity, sorted by the job they do. The reel mixes three different kinds of tool, and that's the part that matters. Three attack networks and systems (PentestGPT, CAI, HexStrike AI), one |
 | ARTEX Handoff — The AI Pentest Framework, Explained & Integrated Safely | Reference content | ARTEX: the AI pentest crew attackers borrowed — and how to run it against yourself first Arjay McCandless's reel [email] Nov 18, 2026) puts it bluntly: an open-source framework called ARTEX is “destroying the internet.” The FBI agrees it's dangerous — its Nov  |
+| Cyber Security Dataset Handoff | Learning path / resource list | nedz_reclassified · Dec 11, 2026 · “Comment CYBER” The free cybersecurity dataset is real. It is also 95 GB, gated, and a third duplicates. The reel points at Vyber07/cyber-security on Hugging Face. No need to comment anything — the link is public, below. But  |
 | Cybersecurity Podcasts Handoff | Learning path / resource list | Five cybersecurity podcasts, in the order Scott plays them Scott Altiparmak — security engineer, 308K followers, self-described "professional cybersecurity yapper" — credits these five shows with getting him into the field and keeping him sharp. Below: what ea |
 | Cybersecurity Projects Handoff | Reference content | 70 cybersecurity projects, beginner to advanced — one GitHub repo JK's reel scrolls a single repository: CarterPerez-dev/Cybersecurity-Projects. It's a catalog of 70 hands-on projects — 43 with full source code today, the rest written-up synopses — with teachi |
 | Cybersecurity Shows Watch Handoff | Learning path / resource list | SCOTT ALTIPARMAK · @SCOTTALTIPARMAK · DEC 13, 2026 Five shows. One is actually about hacking. Scott's cybersecurity watch list is a good list — but it's five different genres wearing one hashtag. One real hacking drama, one startup comedy, one kids' cartoon pl |
@@ -40,6 +42,6 @@ Each row is a candidate CEI Labs module, resource list, or briefing. Original ha
 
 - **Beginner path** — First Flag CTF, Free Cyber Attack Practice, pwn.college
 - **Blue team** — SOC Practice Websites, SOC Blue Team Projects, Threat Intel Websites
-- **Tooling** — Pentest Repos, Pro Pentester Tools, NSA Cyber Tools
+- **Tooling** — Pentest Repos, Pro Pentester Tools, NSA Cyber Tools, 30 Claude Hacking Tools
+- **Data** — Cyber Security Dataset (Hugging Face, cherry-pick defensive slice)
 - **Active Directory** — GOAD lab
-- **Learning paths** — GitHub Cybersecurity Study Plans, Free Cybersecurity Learning Resources
